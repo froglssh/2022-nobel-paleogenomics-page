@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2022諾貝爾生醫獎_古人類遺傳｜臺北市麗山高中生物科林獻升老師製作</title>
+  <style>
+    :root {
+      --ink: #1f2933;
+      --muted: #647083;
+      --paper: #fffdf7;
+      --line: #e4dccf;
+      --deep: #3f2f20;
+      --clay: #9a3412;
+      --ochre: #b7791f;
+      --moss: #4d7c0f;
+      --teal: #0f766e;
+      --blue: #1d4ed8;
+      --slate: #334155;
+      --soft-clay: #fff1e7;
+      --soft-ochre: #fff7dc;
+      --soft-moss: #f0f7df;
+      --soft-teal: #e5f6f3;
+      --shadow: 0 18px 45px rgba(31, 41, 51, 0.13);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", Arial, sans-serif;
+      line-height: 1.75;
+      background:
+        linear-gradient(130deg, rgba(154, 52, 18, 0.10), transparent 30%),
+        linear-gradient(300deg, rgba(77, 124, 15, 0.10), transparent 28%),
+        #f5f0e7;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img, video { display: block; max-width: 100%; }
+
+    .shell {
+      width: min(1180px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      border-bottom: 1px solid rgba(228, 220, 207, 0.88);
+      background: rgba(255, 253, 247, 0.93);
+      backdrop-filter: blur(14px);
+    }
+
+    .nav {
+      min-height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      color: var(--deep);
+      font-weight: 900;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 6px;
+    }
+
+    .nav-links a {
+      padding: 8px 12px;
+      border-radius: 8px;
+      color: #334155;
+      font-size: 0.94rem;
+      font-weight: 760;
+    }
+
+    .nav-links a:hover {
+      color: var(--clay);
+      background: var(--soft-clay);
+    }
+
+    header { padding: 54px 0 34px; }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(330px, 0.95fr);
+      gap: 30px;
+      align-items: stretch;
+    }
+
+    .hero-copy {
+      padding: 46px;
+      border-radius: 8px;
+      color: white;
+      background:
+        linear-gradient(135deg, rgba(63, 47, 32, 0.98), rgba(15, 118, 110, 0.86)),
+        radial-gradient(circle at 90% 12%, rgba(183, 121, 31, 0.52), transparent 36%);
+      box-shadow: var(--shadow);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      padding: 6px 10px;
+      border: 1px solid rgba(255, 255, 255, 0.42);
+      border-radius: 999px;
+      color: #fef3c7;
+      font-size: 0.9rem;
+      font-weight: 850;
+    }
+
+    h1 {
+      margin: 22px 0 16px;
+      font-size: clamp(2.15rem, 5vw, 4.75rem);
+      line-height: 1.06;
+      letter-spacing: 0;
+    }
+
+    .hero-copy p {
+      max-width: 760px;
+      margin: 0;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 1.12rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 10px 16px;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      font-weight: 900;
+      line-height: 1.2;
+    }
+
+    .btn.primary { color: var(--deep); background: #fde68a; }
+    .btn.ghost { color: white; border-color: rgba(255, 255, 255, 0.44); }
+
+    .hero-visual {
+      display: grid;
+      grid-template-rows: auto 1fr;
+      gap: 14px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255, 253, 247, 0.94);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-visual img {
+      width: 100%;
+      height: 310px;
+      object-fit: cover;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .metric-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    .metric {
+      min-height: 104px;
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .metric strong {
+      display: block;
+      color: var(--clay);
+      font-size: 1.6rem;
+      line-height: 1.1;
+    }
+
+    .metric span { color: var(--muted); font-size: 0.86rem; }
+
+    main { padding-bottom: 64px; }
+
+    section {
+      margin-top: 34px;
+      padding: 34px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255, 253, 247, 0.96);
+      box-shadow: 0 8px 24px rgba(31, 41, 51, 0.06);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 2px solid var(--line);
+    }
+
+    h2 {
+      margin: 0;
+      color: var(--deep);
+      font-size: clamp(1.55rem, 3vw, 2.35rem);
+      letter-spacing: 0;
+    }
+
+    .section-head p {
+      max-width: 610px;
+      margin: 0;
+      color: var(--muted);
+    }
+
+    h3 {
+      margin: 0 0 10px;
+      color: var(--clay);
+      font-size: 1.18rem;
+    }
+
+    .lead { color: #334155; font-size: 1.08rem; }
+
+    .concept-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .concept {
+      min-height: 218px;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .concept:nth-child(1) { border-top: 5px solid var(--clay); }
+    .concept:nth-child(2) { border-top: 5px solid var(--ochre); }
+    .concept:nth-child(3) { border-top: 5px solid var(--moss); }
+    .concept:nth-child(4) { border-top: 5px solid var(--teal); }
+
+    .process {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .step {
+      min-height: 128px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .step b { display: block; color: var(--deep); font-size: 1.02rem; }
+    .step span { color: var(--muted); font-size: 0.9rem; }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    .video-wrap {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #0f172a;
+    }
+
+    video, iframe.video-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: none;
+      background: #0f172a;
+    }
+
+    .timeline { display: grid; gap: 12px; }
+
+    .time-item {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 18px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .time-item strong { color: var(--moss); font-size: 1.05rem; }
+
+    .lesson-table {
+      width: 100%;
+      border-collapse: collapse;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .lesson-table th,
+    .lesson-table td {
+      padding: 14px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .lesson-table th { color: white; background: var(--deep); }
+    .lesson-table tr:last-child td { border-bottom: 0; }
+
+    .resource-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .resource {
+      display: flex;
+      min-height: 100%;
+      flex-direction: column;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .resource:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(31, 41, 51, 0.12);
+    }
+
+    .thumb {
+      display: grid;
+      min-height: 186px;
+      place-items: center;
+      overflow: hidden;
+      border-bottom: 1px solid var(--line);
+      background: #f4f1ea;
+    }
+
+    .thumb img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .thumb.symbol {
+      color: var(--deep);
+      font-size: 3rem;
+      font-weight: 900;
+    }
+
+    .resource-body {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      padding: 18px;
+    }
+
+    .tag {
+      align-self: flex-start;
+      margin-bottom: 10px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      color: var(--clay);
+      background: var(--soft-clay);
+      font-size: 0.82rem;
+      font-weight: 900;
+    }
+
+    .resource p {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .resource-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: auto;
+    }
+
+    .mini-btn {
+      padding: 7px 10px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: var(--deep);
+      background: #fff;
+      font-size: 0.9rem;
+      font-weight: 900;
+    }
+
+    .mini-btn:hover {
+      border-color: var(--clay);
+      background: var(--soft-clay);
+    }
+
+    .question-bank {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .q-card {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .q-card b { color: var(--clay); }
+
+    .source-list {
+      display: grid;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .source-list li {
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .source-list a {
+      color: var(--blue);
+      font-weight: 900;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    footer {
+      padding: 28px 0 44px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 980px) {
+      .hero, .two-col { grid-template-columns: 1fr; }
+      .concept-grid, .resource-grid, .question-bank { grid-template-columns: repeat(2, 1fr); }
+      .process { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 680px) {
+      .shell { width: min(100% - 20px, 1180px); }
+      .nav { align-items: flex-start; flex-direction: column; padding: 12px 0; }
+      .nav-links { justify-content: flex-start; }
+      .hero-copy, section { padding: 24px; }
+      .metric-grid, .concept-grid, .resource-grid, .question-bank, .process { grid-template-columns: 1fr; }
+      .section-head, .time-item { display: block; }
+      .lesson-table { display: block; overflow-x: auto; white-space: nowrap; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <nav class="shell nav" aria-label="主導覽">
+      <a class="brand" href="#top">臺北市麗山高中生物科｜林獻升老師製作</a>
+      <div class="nav-links">
+        <a href="#concept">核心概念</a>
+        <a href="#video">原始影片</a>
+        <a href="#lesson">教學流程</a>
+        <a href="#resources">素材庫</a>
+        <a href="#assessment">評量設計</a>
+      </div>
+    </nav>
+  </div>
+
+  <header id="top">
+    <div class="shell hero">
+      <div class="hero-copy">
+        <span class="eyebrow">2022 Nobel Prize in Physiology or Medicine</span>
+        <h1>2022諾貝爾生醫獎_古人類遺傳</h1>
+        <p>這份教學網頁將資料夾內的影片、學習單、資訊圖、科普文章、補充文章、評量試卷與解題簡報整理成一套完整課程。主軸聚焦斯萬特．帕博如何克服古代 DNA 降解與污染，開創古代基因體學，重建尼安德塔人與丹尼索瓦人的基因組，並改寫我們對智人演化、基因交流與現代醫學的理解。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#video">播放原始影片</a>
+          <a class="btn ghost" href="#resources">開啟全部素材</a>
+        </div>
+      </div>
+      <aside class="hero-visual" aria-label="課程視覺摘要">
+        <img src="assets_教學網頁/2022諾貝爾生醫獎＿資訊圖.jpg" alt="2022 諾貝爾生醫獎資訊圖">
+        <div class="metric-grid">
+          <div class="metric"><strong>1997</strong><span>首次取得尼安德塔人 mtDNA 序列</span></div>
+          <div class="metric"><strong>2010</strong><span>尼安德塔人核基因組草圖發表</span></div>
+          <div class="metric"><strong>1-4%</strong><span>非非洲現代人常見尼人基因比例</span></div>
+          <div class="metric"><strong>6%</strong><span>部分族群丹尼索瓦人基因比例可達約 6%</span></div>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section id="concept">
+      <div class="section-head">
+        <h2>核心概念地圖</h2>
+        <p>依學習單、補充文章、評量試卷與諾貝爾官方資料，整理成高中生物可直接銜接的四個概念支點。</p>
+      </div>
+      <div class="concept-grid">
+        <article class="concept">
+          <h3>古代 DNA 是不可能任務</h3>
+          <p>化石中的 DNA 會斷裂、化學修飾並混入細菌與現代人 DNA。帕博建立嚴格無塵室與分析流程，讓極微量古 DNA 成為可研究的證據。</p>
+        </article>
+        <article class="concept">
+          <h3>粒線體 DNA 是突破口</h3>
+          <p>mtDNA 拷貝數遠高於核 DNA，因此在古樣本中較有機會殘留。1997 年的尼安德塔人 mtDNA 定序，是古代基因體學的重要起點。</p>
+        </article>
+        <article class="concept">
+          <h3>演化樹變成演化網</h3>
+          <p>尼安德塔人、丹尼索瓦人與智人並非完全隔絕的分支。基因流動顯示智人走出非洲後，曾與歐亞大陸古人類相遇並繁育後代。</p>
+        </article>
+        <article class="concept">
+          <h3>古老基因仍影響今日</h3>
+          <p>丹尼索瓦人 EPAS1 變異與高海拔適應相關；尼安德塔人基因則影響現代人的免疫反應，可能增加或降低特定感染風險。</p>
+        </article>
+      </div>
+      <div class="process" aria-label="古代基因體學研究流程">
+        <div class="step"><b>1. 取得化石</b><span>從骨骼、牙齒或指骨中尋找可能殘留 DNA 的樣本。</span></div>
+        <div class="step"><b>2. 防止污染</b><span>無塵室、保護衣與嚴格陰性對照排除現代 DNA。</span></div>
+        <div class="step"><b>3. 萃取片段</b><span>古 DNA 多為短片段，常先從 mtDNA 或高拷貝目標開始。</span></div>
+        <div class="step"><b>4. NGS 定序</b><span>大量讀取短片段，再用演算法比對重建基因組。</span></div>
+        <div class="step"><b>5. 演化推論</b><span>比較現代人與古人類序列，分析親緣、遷徙與基因流動。</span></div>
+      </div>
+    </section>
+
+    <section id="video">
+      <div class="section-head">
+        <h2>原始影片與課程導入</h2>
+        <p>影片適合作為第一節導入：先用尼安德塔人 DNA 的驚奇故事引起動機，再回到 DNA 技術與演化概念。</p>
+      </div>
+      <div class="two-col">
+        <div class="video-wrap">
+          <iframe class="video-frame" src="https://drive.google.com/file/d/1xwNy9teBLN0UH40vKA9kvJE93DdhFLFS/preview" allow="autoplay"></iframe>
+        </div>
+        <div>
+          <h3>導入提問</h3>
+          <p class="lead">如果尼安德塔人已經滅絕，為什麼現代歐亞族群的基因組中仍保留著尼安德塔人的片段？</p>
+          <p>建議先讓學生寫下影片中的三個關鍵詞：古代 DNA、基因流動、丹尼索瓦人。接著引導學生思考：化石形態能告訴我們什麼？DNA 又能補上哪些過去看不見的演化證據？</p>
+          <div class="resource-actions">
+            <a class="mini-btn" href="https://drive.google.com/file/d/1xwNy9teBLN0UH40vKA9kvJE93DdhFLFS/view?usp=sharing">開啟 MP4</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="lesson">
+      <div class="section-head">
+        <h2>建議教學流程</h2>
+        <p>可放入人類演化、分子生物技術、族群遺傳、天擇與適應等單元，也適合探究與實作課程。</p>
+      </div>
+      <table class="lesson-table">
+        <thead>
+          <tr>
+            <th>階段</th>
+            <th>教學活動</th>
+            <th>搭配素材</th>
+            <th>學習重點</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>課前預習</td>
+            <td>閱讀學生版學習單前半，標出古代 DNA 的三大困難與 mtDNA 的優勢。</td>
+            <td>學生版學習單、資訊圖</td>
+            <td>DNA 降解、污染、粒線體 DNA、古代基因體學。</td>
+          </tr>
+          <tr>
+            <td>影片導入</td>
+            <td>播放科學影片，請學生用一句話說明「為什麼你我可能都有尼安德塔人 DNA」。</td>
+            <td>MP4 影片、科普文章</td>
+            <td>智人走出非洲、尼安德塔人混血、基因流動。</td>
+          </tr>
+          <tr>
+            <td>概念建構</td>
+            <td>用資訊圖與科普簡報講解 NGS、尼安德塔人核基因組、丹尼索瓦人發現與演化網。</td>
+            <td>資訊圖、科普簡報、補充文章</td>
+            <td>定序技術、親緣關係、丹尼索瓦人、演化樹與演化網。</td>
+          </tr>
+          <tr>
+            <td>課本連結</td>
+            <td>討論生物種概念、天擇、EPAS1 高海拔適應、尼人基因與免疫反應。</td>
+            <td>教師版學習單、補充文章</td>
+            <td>生物種概念、族群基因頻率、自然選擇、適應。</td>
+          </tr>
+          <tr>
+            <td>評量收束</td>
+            <td>使用評量試卷檢核分子生物、演化與古遺傳學整合能力，搭配解題簡報檢討。</td>
+            <td>評量試卷、解題簡報</td>
+            <td>素養題、資料判讀、跨章整合、科學推論。</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>科學故事時間線</h2>
+        <p>把學習單與官方新聞稿中的關鍵事件整理成可投影的敘事線。</p>
+      </div>
+      <div class="timeline">
+        <div class="time-item"><strong>1997</strong><span>帕博團隊成功定序尼安德塔人粒線體 DNA，首次取得已滅絕近親的遺傳序列。</span></div>
+        <div class="time-item"><strong>2008</strong><span>西伯利亞丹尼索瓦洞穴出土一截小指骨，DNA 顯示它不屬於現代人也不屬於尼安德塔人。</span></div>
+        <div class="time-item"><strong>2010</strong><span>尼安德塔人核基因組草圖發表，現代非非洲族群帶有尼安德塔人基因的證據浮現。</span></div>
+        <div class="time-item"><strong>2010</strong><span>丹尼索瓦人被確認為過去未知的古人類，部分大洋洲與東南亞族群保留較高比例丹尼索瓦人基因。</span></div>
+        <div class="time-item"><strong>2012+</strong><span>高覆蓋率古人類基因組與更多樣本讓科學家進一步理解智人遷徙、混血與適應。</span></div>
+        <div class="time-item"><strong>2022</strong><span>斯萬特．帕博因已滅絕古人類基因組與人類演化相關發現獲得諾貝爾生理學或醫學獎。</span></div>
+      </div>
+    </section>
+
+    <section id="resources">
+      <div class="section-head">
+        <h2>完整教學素材庫</h2>
+        <p>所有連結皆指向原資料夾內檔案；PDF 可直接預覽，DOCX/DOTX 適合下載後編修。</p>
+      </div>
+      <div class="resource-grid">
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1TLhMNNR0ldDv_-pWuPuR3XBikkoyluWt/view?usp=sharing"><img src="assets_教學網頁/2022諾貝爾生醫獎學習單＿古人類遺傳（教師版）.jpg" alt="教師版學習單預覽"></a>
+          <div class="resource-body">
+            <span class="tag">教師版學習單</span>
+            <h3>古人類遺傳教師版</h3>
+            <p>含課程基本資訊、影片簡介、核心概念解析、答案與評分引導。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1TLhMNNR0ldDv_-pWuPuR3XBikkoyluWt/view?usp=sharing">PDF</a><a class="mini-btn" href="https://drive.google.com/file/d/1EHoTnTbKprjNTRgGL4_z1s5ecIdFHNkp/view?usp=sharing">DOCX</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1-sm_pAAdfba_V9Ie5EhljxrYOc2pgMNG/view?usp=sharing"><img src="assets_教學網頁/2022諾貝爾生醫獎學習單＿古人類遺傳（學生版）.jpg" alt="學生版學習單預覽"></a>
+          <div class="resource-body">
+            <span class="tag">學生版學習單</span>
+            <h3>尼安德塔人 DNA 你我都有？</h3>
+            <p>適合搭配影片、科普文章與簡報，含深度思考、單選、多選與探究題。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1-sm_pAAdfba_V9Ie5EhljxrYOc2pgMNG/view?usp=sharing">PDF</a><a class="mini-btn" href="https://drive.google.com/file/d/1LWGHyiFJy1c85zGvLHbzmdZ0whLgr3TH/view?usp=sharing">DOCX</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1rA1KVBPkbA4u0gEeGPGxDQsiVlLu0xM9/view?usp=sharing"><img src="assets_教學網頁/2022諾貝爾生醫獎＿資訊圖.jpg" alt="資訊圖預覽"></a>
+          <div class="resource-body">
+            <span class="tag">資訊圖</span>
+            <h3>2022 諾貝爾生醫獎資訊圖</h3>
+            <p>可作為課堂投影、學習單前置閱讀與素材總覽。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1rA1KVBPkbA4u0gEeGPGxDQsiVlLu0xM9/view?usp=sharing">PDF</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1aK5wWOyyJJzoCLN6GLd2A7y05414xOTj/view?usp=sharing"><img src="assets_教學網頁/科普文章__2022諾貝爾生醫獎＿科普文章.jpg" alt="科普文章預覽"></a>
+          <div class="resource-body">
+            <span class="tag">科普文章</span>
+            <h3>2022 諾貝爾生醫獎科普文章</h3>
+            <p>以科普敘事帶出帕博、尼安德塔人、丹尼索瓦人與古代基因體學。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1aK5wWOyyJJzoCLN6GLd2A7y05414xOTj/view?usp=sharing">PDF</a><a class="mini-btn" href="https://drive.google.com/file/d/1o1ubQSogpr5GykSpgkO9yJ9MUq0Ta0ti/view?usp=sharing">DOTX</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1kIuyvtv7Nha9aW-KZKPN_2Q4VIfZXRR7/view?usp=sharing"><img src="assets_教學網頁/科普文章__2022諾貝爾生醫獎＿科普文章簡報.jpg" alt="科普文章簡報預覽"></a>
+          <div class="resource-body">
+            <span class="tag">科普簡報</span>
+            <h3>科普文章簡報</h3>
+            <p>適合課堂講述與學生報告，將科普文章轉化為可投影的簡報素材。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1kIuyvtv7Nha9aW-KZKPN_2Q4VIfZXRR7/view?usp=sharing">PDF</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1xVmcNvB9C2dDp6GyAfwGmX04-L0rZ7UV/view?usp=sharing"><img src="assets_教學網頁/補充文章__2022諾貝爾生醫獎補充文章.jpg" alt="補充文章預覽"></a>
+          <div class="resource-body">
+            <span class="tag">補充文章</span>
+            <h3>古遺傳學補充文章</h3>
+            <p>深入補充古 DNA 技術、基因流動、網狀演化、丹尼索瓦人與現代生理影響。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1xVmcNvB9C2dDp6GyAfwGmX04-L0rZ7UV/view?usp=sharing">PDF</a><a class="mini-btn" href="https://drive.google.com/file/d/1sqTAAXseFWKjYA-v0kf5CznuoukhgX5o/view?usp=sharing">DOCX</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1wB2CTmuvK2BIUpDvaSro3WWoVL1Vk3mR/view?usp=sharing"><img src="assets_教學網頁/評量試卷__2022諾貝爾生醫獎與高中選修生物聯結評量試卷.jpg" alt="評量試卷預覽"></a>
+          <div class="resource-body">
+            <span class="tag">試卷考題</span>
+            <h3>高中選修生物聯結評量試卷</h3>
+            <p>整合 DNA、基因表現、族群遺傳、演化與古代基因體學的素養評量。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1wB2CTmuvK2BIUpDvaSro3WWoVL1Vk3mR/view?usp=sharing">PDF</a><a class="mini-btn" href="https://drive.google.com/file/d/1qaW290zbI67w1KJylujyKSk_WxPYUdLi/view?usp=sharing">DOCX</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1Wcws-ue4p3MS_JtUh4JtEtwE0-UQW9C0/view?usp=sharing"><img src="assets_教學網頁/評量試卷__2022諾貝爾生醫獎_評量解題簡報.jpg" alt="評量解題簡報預覽"></a>
+          <div class="resource-body">
+            <span class="tag">考題詳解簡報</span>
+            <h3>評量解題簡報</h3>
+            <p>搭配評量卷使用，適合檢討時強化題目背後的分子與演化推論。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1Wcws-ue4p3MS_JtUh4JtEtwE0-UQW9C0/view?usp=sharing">PDF</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb symbol" href="https://drive.google.com/file/d/1xwNy9teBLN0UH40vKA9kvJE93DdhFLFS/view?usp=sharing">MP4</a>
+          <div class="resource-body">
+            <span class="tag">原始影片</span>
+            <h3>尼安德塔人 DNA 你我都有？</h3>
+            <p>本機影片檔，可離線播放，適合課程導入與學生自學。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1xwNy9teBLN0UH40vKA9kvJE93DdhFLFS/view?usp=sharing">MP4</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="assessment">
+      <div class="section-head">
+        <h2>評量與討論題設計</h2>
+        <p>此區整理自學習單與評量試卷，可直接用於課堂討論、形成性評量或段考延伸。</p>
+      </div>
+      <div class="question-bank">
+        <article class="q-card">
+          <h3>基礎概念題</h3>
+          <p><b>題目方向：</b>說明古代 DNA 為何難以萃取，並比較 mtDNA 與核 DNA 在古遺傳研究中的優缺點。</p>
+        </article>
+        <article class="q-card">
+          <h3>技術判讀題</h3>
+          <p><b>題目方向：</b>給定短片段定序資料，判斷哪些訊號可能來自古 DNA，哪些可能是細菌或現代人污染。</p>
+        </article>
+        <article class="q-card">
+          <h3>演化推論題</h3>
+          <p><b>題目方向：</b>用基因流動解釋非非洲族群為何普遍帶有尼安德塔人基因。</p>
+        </article>
+        <article class="q-card">
+          <h3>天擇應用題</h3>
+          <p><b>題目方向：</b>以丹尼索瓦人來源的 EPAS1 變異，說明同一基因在不同環境下頻率不同的原因。</p>
+        </article>
+        <article class="q-card">
+          <h3>生物種概念題</h3>
+          <p><b>題目方向：</b>智人與尼安德塔人曾成功混血，這對「生物種概念」提出哪些挑戰？</p>
+        </article>
+        <article class="q-card">
+          <h3>醫學連結題</h3>
+          <p><b>題目方向：</b>討論尼安德塔人基因如何可能同時提供感染保護，也增加特定疾病風險。</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>外部參考來源</h2>
+        <p>本頁主要根據資料夾內文件整理；以下列出已查核的諾貝爾官方來源，方便教師備課與學生延伸閱讀。</p>
+      </div>
+      <ul class="source-list">
+        <li><a href="https://www.nobelprize.org/prizes/medicine/2022/summary/">The Nobel Prize in Physiology or Medicine 2022</a>：官方得主與獲獎理由總覽。</li>
+        <li><a href="https://www.nobelprize.org/prizes/medicine/2022/press-release/">Press release: The Nobel Prize in Physiology or Medicine 2022</a>：官方新聞稿，說明尼安德塔人基因組、丹尼索瓦人與基因流動。</li>
+        <li><a href="https://www.nobelprize.org/prizes/medicine/2022/advanced-information/">Advanced information</a>：官方科學背景資料，適合教師進一步備課。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell">臺北市麗山高中生物科 林獻升老師製作｜2022諾貝爾生醫獎_古人類遺傳 教學網頁</div>
+  </footer>
+</body>
+</html>
